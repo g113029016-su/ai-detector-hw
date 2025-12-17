@@ -3,10 +3,10 @@
 這是一個基於語言學統計特徵開發的 AI 文本辨識工具，旨在區分「人工智慧生成內容」與「人類手寫內容」。本專案之理論架構參考自《AI 偵測技術 — 高階理論篇》。
 
 ## 🌐 在線 Demo
-**
+
 Streamlit網址:https://ai-detector-hw-d8cyrjpju95bkcu4ff5kke.streamlit.app/
 GitHub網址:https://github.com/g113029016-su/ai-detector-hw.git
-**
+
 ---
 
 ## 📖 理論架構與實作指標
